@@ -13,12 +13,7 @@ author_profile: true
    Surface-tension calibration for N-phase mixtures<br>
    <a href="https://arxiv.org/abs/2606.14287">https://arxiv.org/abs/2606.14287</a><br>
    <b><a href="http://marcoteneikelder.github.io/files/2026_ten_Eikelder_surface_tension_arxiv.pdf" style="color: #7b2c35 !important;">pdf preprint</a></b>
-</li>
-<li><b>M.F.P. ten Eikelder</b>, A. Brunk <br>
-   Symmetric structure-preserving discretization of N-phase incompressible fluid mixtures with arbitrary density ratios<br>
-   <a href="https://arxiv.org/abs/2606.12256">https://arxiv.org/abs/2606.12256</a><br>
-   <b><a href="http://marcoteneikelder.github.io/files/2026_ten_Eikelder_symmetric_arxiv.pdf" style="color: #7b2c35 !important;">pdf preprint</a></b>
-</li>    
+</li> 
 <li><b>M.F.P. ten Eikelder</b>, A. Brunk <br>
    Mixture-aware closure of the N-phase Navier--Stokes--Cahn--Hilliard mixture model<br>
    <a href="https://arxiv.org/abs/2604.27999">https://arxiv.org/abs/2604.27999</a><br>
@@ -47,10 +42,16 @@ Matrix-free polynomial preconditioning of saddle point systems using the hyper-p
 </ol>
 <!-- YEAR: 2026 -->
 <h2>2026</h2>
-<ol reversed start="22">
+<ol reversed start="23">
+<li><b>M.F.P. ten Eikelder</b>, A. Brunk <br>
+   Symmetric structure-preserving discretization of N-phase incompressible fluid mixtures with arbitrary density ratios<br>
+   <span style="color: #3b7c78;"><b>Computer Methods Applied Mechanics and Engineering</b></span> (to appear)<br>
+   <a href="https://arxiv.org/abs/2606.12256">https://arxiv.org/abs/2606.12256</a><br>
+   <b><a href="http://marcoteneikelder.github.io/files/2026_ten_Eikelder_symmetric_arxiv.pdf" style="color: #7b2c35 !important;">pdf preprint</a></b>
+</li>   
 <li>X. Xue, <b>M.F.P. ten Eikelder</b>, X. Cheng, M. Gao, Y. Yang, Y. He, S. Wang, S. Cheng, Y. Hu, and P.V. Coveney<br>
    Fast-Forward Prediction of Lattice Boltzmann Equations via Physics-Informed Neural Operators<br>
-<span style="color: #3b7c78;"><b>Nature Communications</b></span> (to appear)<br>
+<span style="color: #3b7c78;"><b>Nature Communications</b></span> 17, Article number: 9243, 2026<br>
    <a href="https://arxiv.org/abs/2509.22411">https://arxiv.org/abs/2509.22411</a><br>
    <b><a href="http://marcoteneikelder.github.io/files/2025_Xue_LBE_arxiv.pdf" style="color: #7b2c35 !important;">pdf preprint</a></b>
 </li>
