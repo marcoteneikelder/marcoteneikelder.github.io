@@ -8,7 +8,7 @@ author_profile: true
     Journal articles
 </font>
 <h2>Under review</h2>
-<ol reversed start="29">
+<ol reversed start="28">
 <li><b>M.F.P. ten Eikelder</b>, A. Brunk <br>
    Surface-tension calibration for N-phase mixtures<br>
    <a href="https://arxiv.org/abs/2606.14287">https://arxiv.org/abs/2606.14287</a><br>
@@ -34,11 +34,6 @@ author_profile: true
    <a href="https://arxiv.org/abs/2507.22195">https://arxiv.org/abs/2507.22195</a><br>
    <b><a href="http://marcoteneikelder.github.io/files/2025_Badrkhani_entropy_arxiv.pdf" style="color: #7b2c35 !important;">pdf preprint</a></b>
   </li>
-  <li>M.L. Mika, <b>M.F.P. ten Eikelder</b>, D. Schillinger, R.R. Hiemstra <br>
-Matrix-free polynomial preconditioning of saddle point systems using the hyper-power method <br>
-<a href="https://arxiv.org/abs/2311.06926">https://arxiv.org/abs/2311.06926</a> <br>
-<b><a href="http://marcoteneikelder.github.io/files/2023_Mika_arxiv.pdf" style="color: #7b2c35 !important;">pdf preprint</a></b>
-</li>
 </ol>
 <!-- YEAR: 2026 -->
 <h2>2026</h2>
@@ -248,6 +243,22 @@ Vancouver, Canada (July 2016), paper PVP2016-63539 <br>
    </li>
 </ol>
 <br>
+
+<br>
+<font size="5">  
+    Technical reports
+</font>
+<ol reversed>    
+      <li>M.L. Mika, <b>M.F.P. ten Eikelder</b>, D. Schillinger, R.R. Hiemstra <br>
+Matrix-free polynomial preconditioning of saddle point systems using the hyper-power method <br>
+<a href="https://arxiv.org/abs/2311.06926">https://arxiv.org/abs/2311.06926</a> <br>
+<b><a href="http://marcoteneikelder.github.io/files/2023_Mika_arxiv.pdf" style="color: #7b2c35 !important;">pdf</a></b>
+</li>
+</ol>
+<br>
+
+
+
 {% if author.googlescholar %}
   You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
 {% endif %}
